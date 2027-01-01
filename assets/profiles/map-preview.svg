@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf5f1"/><stop offset="1" stop-color="#d8e8df"/></linearGradient></defs>
+<rect width="900" height="520" rx="34" fill="url(#bg)"/>
+<path d="M-30 90 C160 20 260 170 410 90 S700 20 930 130" fill="none" stroke="#fff" stroke-width="34"/>
+<path d="M-20 320 C160 220 260 420 430 315 S690 210 930 330" fill="none" stroke="#fff" stroke-width="42"/>
+<path d="M110 -20 C180 130 120 240 220 560 M420 -20 C350 120 470 240 390 560 M720 -20 C630 160 760 300 690 560" fill="none" stroke="#c4d7ce" stroke-width="10"/>
+<path d="M0 190 L900 400 M0 430 L900 150" stroke="#c4d7ce" stroke-width="6" opacity=".65"/>
+<g fill="#2e7d62"><circle cx="260" cy="235" r="18"/><circle cx="570" cy="175" r="18"/><circle cx="690" cy="355" r="18"/></g>
+<g fill="#0b2b22"><circle cx="260" cy="235" r="7"/><circle cx="570" cy="175" r="7"/><circle cx="690" cy="355" r="7"/></g>
+<rect x="38" y="36" width="220" height="54" rx="27" fill="#fff" opacity=".95"/><text x="148" y="70" text-anchor="middle" font-family="Arial" font-size="20" font-weight="800" fill="#0b2b22">Delhi NCR · Nearby</text>
+</svg>

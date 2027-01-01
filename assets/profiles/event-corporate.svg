@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30594d"/><stop offset="1" stop-color="#0d2b22"/></linearGradient></defs>
+<rect width="900" height="560" fill="url(#g)"/>
+<circle cx="120" cy="120" r="55" fill="#d9bd7d" opacity=".35"/><circle cx="760" cy="100" r="90" fill="#fff" opacity=".10"/>
+<rect x="55" y="55" width="790" height="450" rx="30" fill="#fff" opacity=".06" stroke="#fff" stroke-opacity=".18"/>
+<path d="M80 440 Q220 300 360 410 T650 350 T840 400 V505 H80Z" fill="#091f19" opacity=".72"/>
+<circle cx="300" cy="245" r="58" fill="#b77a5a"/><path d="M235 230 Q300 150 365 230 Q330 205 270 210Z" fill="#17231f"/>
+<path d="M210 480 Q220 315 300 310 Q380 315 390 480Z" fill="#1d322d"/>
+<rect x="420" y="205" width="300" height="150" rx="22" fill="#f5f0e8" opacity=".9"/>
+<circle cx="480" cy="260" r="30" fill="#d9bd7d"/><circle cx="560" cy="260" r="30" fill="#d9bd7d"/><circle cx="640" cy="260" r="30" fill="#d9bd7d"/>
+<text x="450" y="395" font-family="Arial" font-size="28" font-weight="800" fill="#fff">Corporate Event</text>
+</svg>
